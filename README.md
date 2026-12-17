@@ -6,7 +6,7 @@
 <!-- Typing headline -->
 <p align="center">
   <a href="https://github.com/Uj1797">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3500&pause=900&color=D4E2F2&center=true&vCenter=true&width=760&lines=Building+LLM+assistants+for+pharma+sales+teams;RAG+%E2%80%A2+Prompt+Engineering+%E2%80%A2+Text-to-SQL+%E2%80%A2+Evals;Python+%E2%80%A2+SQL+%E2%80%A2+PostgreSQL+%E2%80%A2+React;Shipped+3+pharma+products+across+3+continents;Open+to+remote+AI%2C+data+and+lead+roles" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3500&pause=900&color=D4E2F2&center=true&vCenter=true&width=760&lines=Building+AI+assistants+people+actually+use;RAG+%E2%80%A2+Prompt+Engineering+%E2%80%A2+Text-to-SQL+%E2%80%A2+Evals;Python+%E2%80%A2+SQL+%E2%80%A2+PostgreSQL+%E2%80%A2+React;Shipped+products+for+clients+on+3+continents;Open+to+remote+AI+and+data+roles" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -23,10 +23,11 @@
 
 <img align="right" width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uj1797&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=D4E2F2&text_color=C9D6E6" alt="Top languages"/>
 
-- 🤖 **AI Engineer** at **BytePanda Technologies**, building generative AI assistants inside a live pharma sales platform
-- 🩺 One assistant helps **medical reps prepare for and record doctor visits**; another answers **sales-ops questions over live data** with guarded text-to-SQL
-- 🚀 Shipped **3 pharma products** (drug research, pharmaceutical sales, pharmacovigilance) for clients across **Asia, Africa and Europe**
-- 🗄️ Data engineer at heart: cut critical PostgreSQL procedures from **25–30 s to under 2 s** for Mankind Pharma's Pathkind Labs
+- 🤖 **AI Engineer** at **BytePanda Technologies**, building generative AI assistants that real teams use every day
+- 🗣️ One assistant preps field teams for client meetings and turns rough notes into structured records; another answers sales-ops questions over live data with guarded text-to-SQL
+- 🧠 Models I work with: **OpenAI GPT models** and **Llama 3 on Groq**, wired up with RAG, embeddings, function calling and evals
+- 🚀 Shipped **3 production products** for clients across **Asia, Africa and Europe**
+- 🗄️ Data engineer at heart: cut critical PostgreSQL procedures from **25–30 s to under 2 s** for a national diagnostics lab network
 - 🧭 Work closely with clients and their leadership, from discovery and roadmaps to UAT and go-live
 - 🌱 Currently deepening: **LangGraph & agent workflows**, **LLM evaluation**, **AWS deployment of AI services**
 - 📍 Gurugram, India · open to **remote** roles, happy to work **UK/US hours**
