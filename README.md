@@ -61,13 +61,10 @@
 ## 🐉 Battle Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Uj1797&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=D4E2F2&icon_color=FF8A3C&text_color=C9D6E6&count_private=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Uj1797&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=D4E2F2&icon_color=FF8A3C&text_color=C9D6E6&count_private=true&hide_rank=true&hide=stars,issues,contribs&card_width=420" alt="GitHub stats"/>
   <img height="170" src="https://streak-stats.demolab.com?user=Uj1797&theme=tokyonight&hide_border=true&background=0B1220&ring=8EA6C2&fire=FF7A1A&currStreakLabel=D4E2F2" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Uj1797&bg_color=0B1220&color=D4E2F2&line=FF7A1A&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph"/>
-</p>
 
 <!-- Animated footer -->
 <p align="center">
