@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="860" y2="0"><stop offset="0" stop-color="#8ea6c2" stop-opacity="0"/><stop offset="0.5" stop-color="#b9cbe0"/><stop offset="1" stop-color="#8ea6c2" stop-opacity="0"/></linearGradient><filter id="gl" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<path d="M40,20 L410.0,20 M490.0,20 L860,20" stroke="url(#g)" stroke-width="1.5"/>
+<g transform="translate(450.0,20)" stroke="#b9cbe0" stroke-width="2" stroke-linecap="round" fill="none"><path d="M-24,13 L20,-13 M24,13 L-20,-13"/><path d="M-16,2 L-10,12 M16,2 L10,12"/></g><g transform="translate(450.0,20)" fill="#ff8a3c"><circle cx="-25" cy="14" r="2.6"/><circle cx="25" cy="14" r="2.6"/></g>
+<circle r="4" fill="#ff8a3c" filter="url(#gl)"><animateMotion dur="4.5s" repeatCount="indefinite" path="M40,20 L860,20"/><animate attributeName="opacity" values="0;1;1;0" dur="4.5s" repeatCount="indefinite"/></circle>
+<circle r="1.7" fill="#fff3b0"><animateMotion dur="4.5s" repeatCount="indefinite" path="M40,20 L860,20"/><animate attributeName="opacity" values="0;1;1;0" dur="4.5s" repeatCount="indefinite"/></circle>
+</svg>
