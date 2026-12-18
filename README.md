@@ -1,6 +1,6 @@
-<!-- Animated header: original medieval fantasy scene -->
+<!-- Animated header -->
 <p align="center">
-  <img src="./assets/header.svg?v=3" alt="Ujjwal Sharma: AI Engineer, Full-Stack Developer, Data Engineer" width="100%"/>
+  <img src="./assets/header.webp" alt="Ujjwal Sharma: AI Engineer, Full-Stack Developer, Data Engineer" width="100%"/>
 </p>
 
 <!-- Typing headline -->
@@ -69,5 +69,5 @@
 
 <!-- Animated footer -->
 <p align="center">
-  <img src="./assets/footer.svg?v=3" alt="Here be dragons" width="100%"/>
+  <img src="./assets/footer.webp" alt="Here be dragons" width="100%"/>
 </p>
